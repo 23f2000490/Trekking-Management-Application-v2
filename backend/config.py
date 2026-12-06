@@ -12,7 +12,9 @@ class Config:
     # ---- Flask-Security-Too (token based, API only) ----
     SECURITY_PASSWORD_SALT = os.environ.get("SECURITY_PASSWORD_SALT", "dev-salt-change-me")
     SECURITY_TOKEN_AUTHENTICATION_HEADER = "Authentication-Token"
-    SECURITY_PASSWORD_HASH = "pbkdf2_sha512"   # avoids extra argon2 dependency
+    SECURITY_PASSWORD_HASH = "pbkdf2_sha512" 
+    SECURITY_URL_PREFIX = "/security"          # moves built-in Flask-Security pages away from our /api
+    SECURITY_TOKEN_MAX_AGE = 86400             # token valid for 24 hours  # avoids extra argon2 dependency
     SECURITY_REGISTERABLE = False              # we write our own /api/register (trekkers only)
     SECURITY_SEND_REGISTER_EMAIL = False
     SECURITY_TRACKABLE = False

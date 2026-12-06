@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trekking Management Application</title>
+  <link href="{{ url_for('static', filename='vendor/bootstrap.min.css') }}" rel="stylesheet">
+  <script type="importmap">
+  {
+    "imports": {
+      "vue": "{{ url_for('static', filename='vendor/vue.esm-browser.prod.js') }}",
+      "vue-router": "{{ url_for('static', filename='vendor/vue-router.esm-browser.prod.js') }}"
+    }
+  }
+  </script>
+</head>
+<body class="bg-light">
+  <div id="app"><p class="text-center mt-5">Loading...</p></div>
+  <script src="{{ url_for('static', filename='vendor/bootstrap.bundle.min.js') }}"></script>
+  <script type="module" src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
