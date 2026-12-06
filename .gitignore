@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.env
+instance/
+*.db
+*.sqlite3
+dump.rdb
+node_modules/
+exports/
+.vscode/
